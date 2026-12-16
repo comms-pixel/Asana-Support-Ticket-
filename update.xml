@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
-  <app appid='YOUR_EXTENSION_ID'>
-    <updatecheck codebase='YOUR_CRX_DIRECT_URL' version='1.0' />
+  <app appid='eegkodaifllhhejeiocbclepgfhmkeof'>
+    <updatecheck codebase='https://comms-pixel.github.io/Asana-Support-Ticket-/asana-support-extension.crx' version='1.0' />
   </app>
 </gupdate>
